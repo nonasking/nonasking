@@ -1,6 +1,6 @@
 **Minsung Kang** · Backend Developer
 
-Python으로 일하고, 가끔 다른 언어로 딴짓합니다.
+I work in Python, and tinker in other languages now and then.
 
 <br/>
 
