@@ -1,4 +1,4 @@
-**Minsung Kang** · Backend Developer
+**Minsung Kang**
 
 I work in Python, and tinker in other languages now and then.
 
