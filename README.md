@@ -20,4 +20,5 @@ I work in Python, and tinker in other languages now and then.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white)](https://nonasking.github.io/my-resume/)
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@nonasking)
+[![Essays](https://img.shields.io/badge/Essays-3B2F2F?style=flat-square&logo=bookstack&logoColor=white)](https://nonasking.github.io/essays/)
 [![Gmail](https://img.shields.io/badge/nonasking@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nonasking@gmail.com)
